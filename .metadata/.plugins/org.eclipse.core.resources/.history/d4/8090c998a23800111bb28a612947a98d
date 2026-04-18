@@ -1,0 +1,35 @@
+package com.example;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class demo {
+
+	public static void main(String[] args) {
+
+		// 10 num , multiple of 3 , sum of all
+		//sum of min , ma
+		List<Integer> numbrs = Arrays.asList(2,5,2,3,1,4,4,6,3,2);
+//		Integer finlReslt =0;
+//		Integer result =null;
+//		for (Integer integer : numbrs) {
+//			result=integer*3;
+//			
+//			finlReslt+=result;
+//		}
+//		System.out.println(finlReslt);
+		
+		Integer min =null;
+		Integer max=null;
+		for (Integer integer : numbrs) {
+			if(max==null || max>integer) {
+				max=integer;
+			}
+			else if(min==null || min>integer ) {
+				min = integer;
+			}
+		}
+		
+	}
+
+}
